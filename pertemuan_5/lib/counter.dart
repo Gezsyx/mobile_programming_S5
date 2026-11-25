@@ -12,6 +12,7 @@ class _CounterState extends State<Counter> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(title: Text("Fajar Abdul Aziz (24090093)")),
       body: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
@@ -36,12 +37,6 @@ class _CounterState extends State<Counter> {
                   });
                 },
                 icon: Icon(Icons.add),
-              ),
-              ElevatedButton(
-                onPressed: () {
-                  Navigator.pop(context);
-                },
-                child: Text("halaman counter"),
               ),
             ],
           ),

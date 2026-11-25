@@ -12,23 +12,21 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
+        appBar: AppBar(
+          centerTitle: true,
+          toolbarHeight: 80,
+          title: Text(
+            "My Biograph",
+            style: TextStyle(
+              color: Color.fromARGB(255, 255, 245, 244),
+              fontSize: 24,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          backgroundColor: Color.fromARGB(255, 0, 42, 255),
+        ),
         body: ListView(
           children: [
-            Container(
-              height: 180,
-              width: double.infinity,
-              color: Color.fromARGB(255, 0, 42, 255),
-              alignment: Alignment.center,
-              child: Text(
-                "My Biograph",
-                style: TextStyle(
-                  color: Color.fromARGB(255, 255, 245, 244),
-                  fontSize: 38,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-            ),
-
             SizedBox(height: 40),
 
             Center(
@@ -46,7 +44,7 @@ class MyApp extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   Text(
-                    "NAMA: FAJAR",
+                    "NAMA LENGKAP: FAJAR ABDUL AZIZ",
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 34, fontWeight: FontWeight.bold),
                   ),
@@ -55,6 +53,14 @@ class MyApp extends StatelessWidget {
 
                   Text(
                     "NIM: 24090093",
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 34, fontWeight: FontWeight.bold),
+                  ),
+
+                  SizedBox(height: 30),
+
+                  Text(
+                    "KELAS: 5D",
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 34, fontWeight: FontWeight.bold),
                   ),
