@@ -41,6 +41,12 @@ class HomePage extends StatelessWidget {
               },
               child: const Text('Go to Delete Page'),
             ),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/contactlistpage');
+              },
+              child: const Text('Go to Contact List Page'),
+            ),
           ],
         ),
       ),

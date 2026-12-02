@@ -1,4 +1,5 @@
 
+import 'package:crud_flutter/pages/contact_list_page.dart';
 import 'package:crud_flutter/pages/delete_page.dart';
 import 'package:crud_flutter/pages/get_page.dart';
 import 'package:crud_flutter/pages/home_page.dart';
@@ -22,6 +23,7 @@ class MyApp extends StatelessWidget {
         '/putpage': (context) => PutPage(),
         '/patchpage': (context) => PatchPage(),
         '/deletepage': (context) => DeletePage(),
+        '/contactlistpage': (context) => ContactListPage(),
       },
       initialRoute: '/',
     );
